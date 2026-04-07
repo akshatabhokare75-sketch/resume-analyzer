@@ -1,0 +1,9 @@
+python
+java
+html
+css
+javascript
+sql
+machine learning
+data analysis
+react
